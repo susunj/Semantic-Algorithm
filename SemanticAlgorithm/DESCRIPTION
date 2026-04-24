@@ -1,0 +1,17 @@
+Package: SemanticAlgorithm
+Title: Simple Semantic Algorithm
+Version: 0.0.0.9000
+Authors@R: 
+    person(given = "Sunjuri", 
+    family = "Sun", 
+    email = "sunjuri.sun@ki.se", 
+    role = c("aut", "cre"))
+Description: This package can be used to summarise positive and negative words within a document.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    dplyr (>= 1.1.4),
+    stringr (>= 1.5.2),
+    tidytext (>= 0.4.3)
